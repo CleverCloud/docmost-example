@@ -1,5 +1,3 @@
-![Clever Cloud logo](/github-assets/clever-cloud-logo.png)
-
 # Docmost on Clever Cloud
 
 [![Docmost – Open-source collaborative wiki & documentation](https://img.shields.io/badge/Docmost-Wiki%20%26%20Documentation-blue)](https://docmost.com/)
